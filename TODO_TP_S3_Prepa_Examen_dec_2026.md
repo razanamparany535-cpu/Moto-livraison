@@ -22,7 +22,7 @@
 | Étudiant 2 : numéro étudiant |ETU004890 |
 | Étudiant 2 : user Git | Landryx119|
 | SGBD choisi (MySQL ou PostgreSQL) | MySQL|
-| Lien du dépôt Git | https://github.com/razanamparany535-cpu/TP_Exam_Coop_Moto.git |
+| Lien du dépôt Git | https://github.com/razanamparany535-cpu/Moto-livraison.git |
 | Date de dernière mise à jour | |
 
 ## Avancement global
