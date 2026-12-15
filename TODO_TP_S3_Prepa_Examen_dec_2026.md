@@ -70,12 +70,12 @@ Livrables de cette partie : schéma (image ou PDF) et script `create_tables.sql`
 
 | ✔ | Tâche | Qui | Statut | Remarque |
 |---|---|---|---|---|
-| [ ] | Script `insert_data.sql` créé | | À faire | |
-| [ ] | Au moins 4 motos et 4 livreurs | | À faire | |
-| [ ] | Au moins 2 dépôts et 4 zones (ex : Analakely, Ivandry) avec distances | | À faire | |
-| [ ] | Tournées réparties sur au moins 2 mois, avec plusieurs tournées par jour | | À faire | |
-| [ ] | Cas particuliers présents : un livreur sur deux motos à deux jours différents | | À faire | |
-| [ ] | Pannes insérées, dont une qui chevauche deux mois | | À faire | |
+| [X] | Script `insert_data.sql` créé | Etudiant 1| Fait |Script placé dans `database/insert_data.sql`, avec réinitialisation des tables puis insertion des données. |
+| [x] | Au moins 4 motos et 4 livreurs | Etudiant 1| Fait | 4 motos (`AA-101-BB` à `AA-404-EE`) et 4 livreurs (Rakoto Jean, Rabe Paul, Randria Luc, Rasoa Marie). |
+| [x] | Au moins 2 dépôts et 4 zones (ex : Analakely, Ivandry) avec distances | Etudiant 1| Fait | 2 dépôts : Analakely et Ivandry ; 4 zones : Analakely, Ivandry, Antanimena, Ankorondrano ; 8 couples dépôt/zone avec distance en km.|
+| [x] | Tournées réparties sur au moins 2 mois, avec plusieurs tournées par jour | Etudiant 1| Fait| 25 tournées du `2026-10-01` au `2026-11-16` ; plusieurs tournées par jour, par exemple 3 le `2026-10-01`, 3 le `2026-11-01`, 3 le `2026-11-16`.|
+| [x] | Cas particuliers présents : un livreur sur deux motos à deux jours différents | Etudiant 1| Fait | Le livreur 1 (Rakoto Jean) utilise la moto 1 le `2026-10-01` puis la moto 2 le `2026-10-02`.|
+| [x] | Pannes insérées, dont une qui chevauche deux mois | Etudiant 1| Fait | Panne moto 3 du `2026-10-28 08:00:00` au `2026-11-04 18:00:00` ; autres pannes : moto 2 du 10 au 12 novembre, moto 4 du 25 au 26 octobre.|
 
 ## 3. Saisie des tournées
 
